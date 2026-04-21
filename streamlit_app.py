@@ -84,8 +84,8 @@ def inject_styles():
         .hero {
             padding: 1.5rem 1.7rem;
             border-radius: 22px;
-            background: #000000;
-            color: #ffffff;
+            background: #ffffff;
+            color: #111111;
             box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
             margin-bottom: 1rem;
             border: 1px solid #111111;
@@ -93,11 +93,11 @@ def inject_styles():
         .hero h1 {
             margin: 0;
             font-size: 2.2rem;
-            color: #ffffff;
+            color: #111111;
         }
         .hero p {
             margin: 0.45rem 0 0 0;
-            color: #f2f2f2;
+            color: #111111;
             font-size: 1rem;
         }
         .panel {
@@ -110,17 +110,18 @@ def inject_styles():
         .risk-card {
             padding: 1rem 1.1rem;
             border-radius: 18px;
-            color: white;
-            background: #000000;
+            color: #111111;
+            background: #ffffff;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
             border: 1px solid #111111;
         }
         .risk-card h3, .risk-card h2, .risk-card p {
             margin: 0;
+            color: #111111;
         }
         .risk-card p {
             margin-top: 0.35rem;
-            color: rgba(255, 255, 255, 0.88);
+            color: #111111;
         }
         .stButton > button, .stFormSubmitButton > button {
             width: 100%;
@@ -128,13 +129,13 @@ def inject_styles():
             border: 1px solid #111111;
             padding: 0.8rem 1rem;
             font-weight: 700;
-            background: #000000;
-            color: #ffffff;
+            background: #ffffff;
+            color: #111111;
             box-shadow: none;
         }
         .stButton > button:hover, .stFormSubmitButton > button:hover {
-            background: #222222;
-            color: #ffffff;
+            background: #f3f3f3;
+            color: #111111;
         }
         div[data-testid="stMetric"] {
             background: #ffffff;
@@ -183,6 +184,12 @@ def inject_styles():
             background: #ffffff !important;
             color: #111111 !important;
             border: 1px solid #d9d9d9 !important;
+        }
+        .stProgress > div > div {
+            background-color: #111111 !important;
+        }
+        .stProgress > div {
+            background-color: #e9e9e9 !important;
         }
         </style>
         """,
