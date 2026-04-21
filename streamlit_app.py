@@ -69,52 +69,51 @@ def inject_styles():
         """
         <style>
         .stApp {
-            background:
-                radial-gradient(circle at top left, rgba(245, 219, 170, 0.45), transparent 28%),
-                radial-gradient(circle at top right, rgba(173, 216, 189, 0.35), transparent 24%),
-                linear-gradient(180deg, #f7f1e3 0%, #fcfaf4 50%, #f2ede2 100%);
-            color: #2f2418;
+            background: #ffffff;
+            color: #111111;
         }
         .stApp, .stApp p, .stApp label, .stApp li, .stApp span {
-            color: #2f2418;
+            color: #111111;
         }
         .stMarkdown, .stText, .stCaption, .stCode, .stAlert {
-            color: #2f2418;
+            color: #111111;
         }
         h1, h2, h3, h4, h5, h6 {
-            color: #2b1d12;
+            color: #000000;
         }
         .hero {
             padding: 1.5rem 1.7rem;
             border-radius: 22px;
-            background: linear-gradient(135deg, rgba(107, 58, 21, 0.95), rgba(169, 98, 34, 0.9));
-            color: #fff8ef;
-            box-shadow: 0 18px 45px rgba(95, 52, 18, 0.18);
+            background: #000000;
+            color: #ffffff;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
             margin-bottom: 1rem;
+            border: 1px solid #111111;
         }
         .hero h1 {
             margin: 0;
             font-size: 2.2rem;
-            color: #fff8ef;
+            color: #ffffff;
         }
         .hero p {
             margin: 0.45rem 0 0 0;
-            color: #f8e8d1;
+            color: #f2f2f2;
             font-size: 1rem;
         }
         .panel {
-            background: rgba(255, 252, 246, 0.86);
-            border: 1px solid rgba(122, 89, 45, 0.12);
+            background: #ffffff;
+            border: 1px solid #d9d9d9;
             border-radius: 18px;
             padding: 1rem 1.1rem;
-            box-shadow: 0 12px 30px rgba(87, 60, 24, 0.08);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
         }
         .risk-card {
             padding: 1rem 1.1rem;
             border-radius: 18px;
             color: white;
-            background: linear-gradient(135deg, #274c3e, #4f7c67);
-            box-shadow: 0 12px 30px rgba(39, 76, 62, 0.18);
+            background: #000000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            border: 1px solid #111111;
         }
         .risk-card h3, .risk-card h2, .risk-card p {
             margin: 0;
@@ -126,41 +125,64 @@ def inject_styles():
         .stButton > button, .stFormSubmitButton > button {
             width: 100%;
             border-radius: 14px;
-            border: none;
+            border: 1px solid #111111;
             padding: 0.8rem 1rem;
             font-weight: 700;
-            background: linear-gradient(135deg, #7f461c, #b56b28);
-            color: white;
-            box-shadow: 0 10px 22px rgba(127, 70, 28, 0.22);
+            background: #000000;
+            color: #ffffff;
+            box-shadow: none;
         }
         .stButton > button:hover, .stFormSubmitButton > button:hover {
-            background: linear-gradient(135deg, #6d3b17, #9d5e24);
-            color: white;
+            background: #222222;
+            color: #ffffff;
         }
         div[data-testid="stMetric"] {
-            background: rgba(255, 249, 239, 0.88);
-            border: 1px solid rgba(122, 89, 45, 0.12);
+            background: #ffffff;
+            border: 1px solid #d9d9d9;
             padding: 0.9rem;
             border-radius: 16px;
         }
         div[data-testid="stMetric"] label,
         div[data-testid="stMetric"] div {
-            color: #2b1d12;
+            color: #111111;
         }
         div[data-baseweb="input"] input,
         div[data-baseweb="input"] textarea,
         div[data-baseweb="select"] input {
-            color: #2f2418 !important;
-            -webkit-text-fill-color: #2f2418 !important;
+            color: #111111 !important;
+            -webkit-text-fill-color: #111111 !important;
+            background: #ffffff !important;
         }
         div[data-baseweb="input"] {
-            background: rgba(255, 252, 246, 0.95);
+            background: #ffffff;
+            border: 1px solid #bfbfbf;
+            border-radius: 10px;
         }
         [data-testid="stDataFrame"] * {
-            color: #2f2418 !important;
+            color: #111111 !important;
         }
         [data-testid="stExpander"] * {
-            color: #2f2418;
+            color: #111111;
+        }
+        [data-testid="stCodeBlock"] pre,
+        .stCodeBlock pre,
+        code {
+            color: #111111 !important;
+            background: #f5f5f5 !important;
+        }
+        [data-testid="stNumberInput"] label,
+        [data-testid="stTextInput"] label,
+        [data-testid="stSelectbox"] label {
+            color: #111111 !important;
+            font-weight: 600;
+        }
+        [data-testid="stDataFrame"] {
+            background: #ffffff;
+        }
+        .stAlert {
+            background: #ffffff !important;
+            color: #111111 !important;
+            border: 1px solid #d9d9d9 !important;
         }
         </style>
         """,
